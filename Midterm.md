@@ -211,6 +211,7 @@ async function deleteContact(ctx) {
 console.log('Server run at http://127.0.0.1:8000')
 await app.listen({ port: 8000 });
 ```
+[blog.db](https://github.com/nakirifumiya/ws112a/blob/master/blog%20(1).db)
 *render.js
 ```js
 export function layout(title, content, user) {
