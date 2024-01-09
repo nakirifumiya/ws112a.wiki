@@ -114,3 +114,5 @@ await app.listen({ port: 8000 });
     <li><a href="/public/hw4(add).html">註冊 (Add)</a></li>
     <li><a href="/public/hw4(find).html">登入 (Find)</a></li>
 </ol>
+
+參考自網路文章，閱讀完作者編寫的code之後自行臨摹
