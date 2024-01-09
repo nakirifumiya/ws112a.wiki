@@ -40,3 +40,5 @@ else if(ctx.request.url.pathname==`/to/nqu/csie`){
 console.log('start at : http://127.0.0.1:8000')
 await app.listen({ port: 8000 });
 ```
+
+*參考自網路文章，閱讀完作者編寫的code之後臨摹學習
