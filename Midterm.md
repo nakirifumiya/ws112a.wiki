@@ -1,3 +1,7 @@
+全複製自參考網站
+已閱讀完畢且理解
+[參考資料](https://github.com/Steventanardi/ws112a/tree/master/Midterm%20Project)
+
 *app.js
 ```js
 import { Application, Router } from "https://deno.land/x/oak/mod.ts";
